@@ -74,6 +74,11 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participant-list {
+  margin-left: 20px;
+  overflow-wrap: anywhere;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
